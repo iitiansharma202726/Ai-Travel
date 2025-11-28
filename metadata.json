@@ -1,0 +1,7 @@
+{
+  "name": "Automated Travel Planner Agent",
+  "description": "An AI-powered travel assistant built with Gemini 2.5 Flash and Google Search Grounding. It generates detailed, multi-day itineraries complete with real-time attraction data, weather forecasts, estimated costs, and packing suggestions based on destination and budget.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
